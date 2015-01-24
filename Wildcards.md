@@ -51,6 +51,12 @@ Normally, when writing a regular expression with a non-capture part, you’d wra
 
 ---
 
+#### Optional characters
+
+Once again, and due to the nature of the modules operations, making characters optional is not the same as it would be when using a regular expression. For example, if you wanted to make the last forward slash optional in the Source Path, you’d normally do this: `/?`. But that’s not the case here. Instead, use `[/]` – you just need to wrap the single character in square braces. (If you [turn on debug mode](ModuleConfiguration#debug-mode), you’ll see how it works.)
+
+---
+
 #### Some examples
 
 Source                                 | Destination URI
@@ -61,7 +67,7 @@ cms/`{page:segment}`.`{extension:ext}` | `{page}`/
 index.php?page=`{page:segments}`       | `{page}`/
 index.php/`{page:segments}`            | `{page}`/
 products.aspx?ProdName=`{product:id}`  | products/`{product}`/
-`<wp-admin|wp-login>{all}`             | http://www.gtfo.org/
+`<wp-admin>`                           | http://www.gtfo.org/
 
 ---
 
