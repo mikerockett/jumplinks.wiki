@@ -43,7 +43,7 @@ Examples:
 
 **3. Timed Activation**
 
-If you want your jumplink to only activate from a certain time (and, optionally, until a certain time), then enter the dates and times using the pickers provided.
+If you want your jumplink to only activate from a certain time (and/or, optionally, until a certain time), then enter the dates and times using the pickers provided.
 
 Note that you can make use of *either/or* a start/end time. If you select a start time, but not an end time, then the jumplink will only activate after the start time. If you only select an end time, then the jumplink will de-activate at that time, unless you change it.
 
