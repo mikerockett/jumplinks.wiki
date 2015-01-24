@@ -51,7 +51,7 @@ Normally, when writing a regular expression with a non-capture part, you’d wra
 
 ---
 
-#### Some examples
+#### [Some examples](#examples)
 
 Source                                 | Destination URI
 ------                                 | -----------
