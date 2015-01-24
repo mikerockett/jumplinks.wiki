@@ -29,10 +29,9 @@ The module manages your permanent and temporary redirects (jumplinks) - useful f
 
 ### Documentation Contents
 
-1. [Registering/Editing/Deleting jumplinks](Working-With-Jumplinks)
+1. [Registering/Editing/Deleting jumplinks](Working-with-Jumplinks)
 2. [How to use wildcards](Wildcards)
 3. [... and smart wildcards](Smart-Wildcards)
-4. [Working with timed activation](Timed-Activation)
 5. [Mapping collections](Mapping-Collections)
 6. [Importing from CSV/ProcessRedirects](Importing)
 7. [Module Configuration](Configuration)
