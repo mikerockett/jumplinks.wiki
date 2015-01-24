@@ -13,7 +13,9 @@ The page will present four fields to you:
 
 ---
 
-**1. In the Source Path field, enter the URI you'd like to match. Omit the leading forward slash.**
+**1. In the Source Path field, enter the URI you'd like to match.**
+
+Omit the leading forward slash.
 
 Examples:
 
