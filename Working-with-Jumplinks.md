@@ -31,6 +31,12 @@ In most cases, you'll want to use the page selector, unless you're making use of
 
 When entering your own URI, please omit the leading slash. If you want to use an absolute URL, then plase enter the full URL scheme (i.e. "http://" or "ftp://").
 
+Examples:
+
+- about/
+- welcome/
+- some-page/
+
 ---
 
 **3. Timed Activation**
