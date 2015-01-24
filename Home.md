@@ -12,7 +12,7 @@ Jumplinks is a Process module intended for ProcessWire 2.6, and is an enhanced v
 
 The module manages your permanent and temporary redirects (jumplinks) - useful for when you're migrating over to ProcessWire from another CMS. Each jumplink supports standard and smart wildcards, so that you need not create multiple redirects for articles or blog entries.
 
-> Unlike other modules for other platforms, wildcards in Jumplinks are much easier to work with, as we don't expose Regular Expressions - instead, we use parameters.
+> Unlike other modules for other platforms, wildcards in Jumplinks are much easier to work with, as we don't expose Regular Expressions - instead, we use parameters/placeholders.
 
 ---
 
