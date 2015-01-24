@@ -36,7 +36,7 @@ How does this work? Simple: In this example, the source is looking for an ID. If
 
 The format for the destination wildcard is:
 
-    {name:mapping-collection-name}
+    {name|mapping-collection-name}
 
 Where `name` is anything you want, and `mapping-collection-name` is the name of the collection you've installed.
 
