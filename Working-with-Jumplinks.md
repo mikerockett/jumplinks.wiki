@@ -22,6 +22,7 @@ Examples:
 - about.php
 - Welcome/default.aspx
 - somepage.html
+- facebook
 
 ---
 
@@ -36,6 +37,7 @@ Examples:
 - about/
 - welcome/
 - some-page/
+- https://www.facebook.com/my-page
 
 ---
 
