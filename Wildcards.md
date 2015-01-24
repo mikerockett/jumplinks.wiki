@@ -47,7 +47,7 @@ segments | A set of common segments (separated by slashes)
 
 As the module makes use of expressions, there may be cases where you don’t want a parameter/wildcard to be captured for the Destination URI/URL.
 
-Normally, when writing a regular expression with a non-capture part, you’d wrap it like so: `(?:expression)`. Because of the nature of the module, the syntax has changed to \<expression\>.
+Normally, when writing a regular expression with a non-capture part, you’d wrap it like so: `(?:expression)`. Because of the nature of the module, the syntax has changed to `<expression>`.
 
 ---
 
