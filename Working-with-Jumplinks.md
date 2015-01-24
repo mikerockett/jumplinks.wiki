@@ -23,7 +23,7 @@ Examples:
 
 ---
 
-2. Then, either select a destination page, or enter your own URI/URL
+**2. Then, either select a destination page, or enter your own URI/URL**
 
 In most cases, you'll want to use the page selector, unless you're making use of [wildcards](Wildcards), [mapping collections](Mapping-Collections), or absolute URLs. As such, using the selector is optional.
 
@@ -31,7 +31,7 @@ When entering your own URI, please omit the leading slash. If you want to use an
 
 ---
 
-3. Timed Activation
+**3. Timed Activation**
 
 If you want your jumplink to only activate from a certain time (and, optionally, until a certain time), then enter the dates and times using the pickers provided.
 
