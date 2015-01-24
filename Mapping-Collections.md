@@ -44,7 +44,7 @@ Where `name` is anything you want, and `mapping-collection-name` is the name of 
 
 #### What if the requested ID doesn't exist?
 
-If the ID does not exist in your collection, then it'll simply replace the destination paramater with the ID itself.
+If the ID does not exist in your collection, then it'll simply replace the destination parameter with the ID itself.
 
 In our running example, `category.php?catid=124` would redirect to `category/124`, because `124` was not defined in the collection.
 
