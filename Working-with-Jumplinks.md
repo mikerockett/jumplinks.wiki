@@ -49,10 +49,12 @@ Note that you can make use of *either/or* a start/end time. If you select a star
 
 ---
 
-#### Editing/Deleting Jumplinks
+#### Editing/Deleting Jumplinks:
 
 You can edit your jumplinks by clicking on their source paths under *Setup* > *Jumplinks*.
 
 If you want to delete one, the option is provided at the bottom of the editing screen.
+
+---
 
 #### Next: [Making use of wildcards](Wildcards)
