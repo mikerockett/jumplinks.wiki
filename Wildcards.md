@@ -61,7 +61,7 @@ cms/`{page:segment}`.`{extension:ext}` | `{page}`/
 index.php?page=`{page:segments}`       | `{page}`/
 index.php/`{page:segments}`            | `{page}`/
 products.aspx?ProdName=`{product:id}`  | products/`{product}`/
-`<wp-admin|wp-login>{all}`          | http://www.gtfo.org/
+`<wp-admin|wp-login>{all}`             | http://www.gtfo.org/
 
 ---
 
