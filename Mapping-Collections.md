@@ -20,7 +20,7 @@ For example:
 
 Of course, it would take forever to type all these in if you have a large list of categories, so see if your old platform can export them in this format. If not, then write a small script that pulls them from your database and saves them in the format required.
 
-**Note:** Each mapping will be cleaned according to the [*Wildcard Cleaning* setting](Module-Configuration#wildcard-cleaning) defined in the module's configuration.
+**Note:** Each mapping will be cleaned according to the [*Wildcard Cleaning* setting](Configuration#wildcard-cleaning) defined in the module's configuration.
 
 ---
 
