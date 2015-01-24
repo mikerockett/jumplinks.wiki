@@ -2,7 +2,7 @@
 
 To import your redirects from CSV, switch to the *Import* tab under *Setup* > *Jumplinks* and click on *Import from CSV*.
 
-You'll be presented with a form that contains two field - one for your CSV data, and another for letting the module know if your data contains headers.
+You'll be presented with a form that contains two fields - one for your CSV data, and another for letting the module know if your data contains headers.
 
 Paste in your old redirects into the text area, where each one is on its own line. You may use any standard delimeter you like (comma, colon, semi-colon, period, pipe, or tab), so long as it is consistent throughout. Any URI/URL that contains the delimter must be wrapped in double quotes.
 
