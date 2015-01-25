@@ -25,3 +25,7 @@ If you're migrating over to a new PW site slowly on a production server, and you
 Say you move your old site from `abcaccounting.com` to `old.abcaccounting.com`, and your new PW site is now running from the original domain, requests for the old site will still come into that domain. When specifying a Legacy Domain, Jumplinks will check to see if the requested page exists on the legacy domain. If it returns one of the accepted status codes (also defined in the configuration page), the user will be redirected to that domain.
 
 **Note:** This check is performed *after* the check for redirects. So, if you've created a new page that would replace the old, and created a jumplink for it, then the legacy domain won't be checked.
+
+#### Debug Mode
+
+As defined in the module: If you run into any problems with your jumplinks, you can turn on debug mode. Once turned on, you'll be shown a scan log when a 404 Page Not Found is hit. That will give you an indication of what may be going wrong. If it doesn't, and you can't figure it out, then paste your log into the [support thread](https://processwire.com/talk/topic/8697-module-jumplinks/) on the forums.
