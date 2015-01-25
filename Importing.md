@@ -18,6 +18,11 @@ Paste in your old redirects into the text area, where each one is on its own lin
     promo1,promotions/jan-sales/,2015-01-01 00:00:00,2015-01-15 12:59:00
     careers.html,careers-centre/,,
 
+**Example 3:** (you can use different delimiters, and you can use quotes - which you should do if a path contains the delimiter being used)
+
+    about.html;"company/about/"
+    "services.html";"company/solutions/"
+
 Then, click on *Import Data*, and your new jumplinks will be registered.
 
 **Conversion Notes:**
