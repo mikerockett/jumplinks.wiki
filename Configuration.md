@@ -12,6 +12,8 @@ Because Jumplinks uses wildcards, you may find that they need to be cleaned in o
 * **Clean, but don't change case** - Same as above, but the case won't be changed.
 * **Don't clean at all** (not recommended) - This option is only there for the few developers who need paths to retain their integrity. 99% of folks won't use this.
 
+> **Note:** If you want a specific wildcard to not be cleaned, add an exclamation mark before its name in the destination URI/URL. For example: `search/?1={!query}`.
+
 #### Enhanced Wildcard Cleaning
 
 As the setting defines it: When enabled, wildcard cleaning goes a step further by means of breaking and hyphenating TitleCase wildcards, as well as those that contain abbreviations (ex: `NASALaunch`). Examples: `EnvironmentStudy` would become `environment-study` and `NASALaunch` would become `nasa-launch`.
