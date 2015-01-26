@@ -30,7 +30,7 @@ Examples:
 
 In most cases, you'll want to use the page selector, unless you're making use of [wildcards](Wildcards), [mapping collections](Mapping-Collections), or absolute URLs. As such, using the selector is optional.
 
-When entering your own URI, please omit the leading slash. If you want to use an absolute URL, then plase enter the full URL scheme (i.e. "http://" or "ftp://").
+When entering your own URI, please omit the leading slash. If you want to use an absolute URL, then enter the full URL scheme (i.e. "http://" or "ftp://").
 
 Examples:
 
@@ -53,7 +53,7 @@ Note that you can make use of *either/or* a start/end time. If you select a star
 
 You can edit your jumplinks by clicking on their source paths under *Setup* > *Jumplinks*.
 
-If you want to delete one, the option is provided at the bottom of the editing screen.
+If you want to delete one, the option is provided at the bottom of the editing page.
 
 ---
 
