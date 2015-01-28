@@ -10,3 +10,7 @@ Timed activation is also supported:
 The method doesn't return anything, so please make sure that the data you provide is correct.
 
 In terms of validation: leading slashed will be stripped.
+
+---
+
+#### Next: [Adding Mapping Collections via the API](Add-Mapping-Collections-with-API)
