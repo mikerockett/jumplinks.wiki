@@ -35,4 +35,5 @@ The module manages your permanent and temporary redirects (jumplinks) - useful f
 5. [Mapping collections](Mapping-Collections)
 6. [Importing from CSV/ProcessRedirects](Importing)
 7. [Module Configuration](Configuration)
-8. [Adding jumplinks with your own module](Add-with-API)
+8. [Adding jumplinks via the API](Add-with-API)
+9. [Adding Mapping Collections via the API(Add-Mapping-Collections-with-API)
