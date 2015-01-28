@@ -13,3 +13,5 @@ And you don't have to use IDs:
         'services' => 'solutions',
         'contact-us => 'connect',
     ));
+
+**Note**: As with adding them via the admin panel, all values will be cleaned according to the Wildcard Cleaning settings in the module's config. If Enhanced Wildcard Cleaning is enabled, then 'helloThere' will become 'hello-there' in order to conform with the RFC standard PW uses.
