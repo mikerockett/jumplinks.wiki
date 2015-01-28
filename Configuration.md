@@ -31,3 +31,7 @@ Say you move your old site from `abcaccounting.com` to `old.abcaccounting.com`, 
 #### Debug Mode
 
 As defined in the module: If you run into any problems with your jumplinks, you can turn on debug mode. Once turned on, you'll be shown a scan log when a 404 Page Not Found is hit. That will give you an indication of what may be going wrong. If it doesn't, and you can't figure it out, then paste your log into the [support thread](https://processwire.com/talk/topic/8697-module-jumplinks/) on the forums.
+
+---
+
+#### Next: [Adding jumplinks via the API](Add-with-API)
