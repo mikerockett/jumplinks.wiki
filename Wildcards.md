@@ -22,7 +22,7 @@ By naming our parameters, we can easily see what's going on. (This gets even bet
 
 Each wildcard should be formatted like this:
 
-`{name:type}`
+    {name:type}
 
 You can use any `name` you like, so long as it is only comprised of letters.
 
