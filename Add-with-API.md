@@ -1,6 +1,6 @@
 If your module needs to create jumplinks, you can make a call to the public `add()` API method. For example:
 
-    $this->modules->ProcessJumplinks->add('{id}/{title}', 'posts/{title}');
+    $this->modules->ProcessJumplinks->add('{id}/{title}', 'posts/{title}/');
 
 Timed activation is also supported:
 
