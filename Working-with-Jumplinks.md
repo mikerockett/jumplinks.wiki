@@ -2,9 +2,9 @@
 
 ---
 
-Under *Setup*, navigate to Jumplinks. If you haven't created any jumplinks, you'll be promted to create your first.
+Under *Setup*, navigate to Jumplinks. Click on "Register First/Another/New Jumplink"
 
-The page will present four fields to you:
+The page that loads will present four fields to you:
 
 - Source Path
 - Select a Page
