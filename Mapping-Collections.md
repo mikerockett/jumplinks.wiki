@@ -52,4 +52,4 @@ In our running example, `category.php?catid=124` would redirect to `category/124
 
 ---
 
-#### Next: [Importing from CSV/ProcessRedirects](Importing)
+#### Next: [Destination Selectors](Destination-Selectors)
