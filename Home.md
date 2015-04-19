@@ -4,7 +4,7 @@
 
 #### What it is
 
-Jumplinks is a Process module intended for ProcessWire 2.5, and is an enhanced version of the original [ProcessRedirects](https://processwire.com/talk/topic/148-release-redirects/) by [Antti](https://twitter.com/apeisa).
+Jumplinks is a Process module intended for ProcessWire 2.5/2.6, and is an enhanced version of the original [ProcessRedirects](https://processwire.com/talk/topic/148-release-redirects/) by [Antti](https://twitter.com/apeisa).
 
 ---
 
