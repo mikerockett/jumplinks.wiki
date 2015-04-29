@@ -23,6 +23,8 @@ The module manages your permanent and temporary redirects (jumplinks) - useful f
 - Mapping collections for converting ID-based URIs to their named-equivalents
 - Selectors for finding pages containing legacy location information
 - Timed activation (start and/or end at a specific time)
+- Monitors 404-hits so you can later create jumplinks for them
+- Remembers last hit on a jumplink, and notifies you if it has gone stale
 - Support for legacy domains if you're migrating over slowly on a production server
 - The ability to import your jumplinks from CSV or from ProcessRedirects
 
