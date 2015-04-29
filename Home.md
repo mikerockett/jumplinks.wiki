@@ -32,7 +32,7 @@ The module manages your permanent and temporary redirects (jumplinks) - useful f
 
 ### Documentation Contents
 
-1. [Registering/Editing/Deleting jumplinks](Working-with-Jumplinks)
+1. [Registering, editing, deleting, and cleaning up stale jumplinks](Working-with-Jumplinks)
 2. [How to use wildcards](Wildcards)
 3. [... and smart wildcards](Smart-Wildcards)
 5. [Mapping collections](Mapping-Collections)
