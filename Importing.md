@@ -46,4 +46,4 @@ Then, click on *Import Data*, and your new jumplinks will be registered.
 
 ---
 
-#### Next: [Module Configuration](Configuration)
+#### Next: [404 Monitor](404-Monitor)
