@@ -57,4 +57,8 @@ If you want to delete one, the option is provided at the bottom of the editing p
 
 ---
 
+#### Cleaning up Stale Jumplinks:
+
+Since 1.3.0, the date and time of the last hit on a jumplink is recorded. The date can be seen by hovering over its hit counter (which will be blue when there have been hits), or by opening the jumplink editor. Furthermore, if a jumplink hasn't been hit in the last 30 days, that jumplink will be highlighted in the table, and a message saying that it is safe to delete will appear when editing it.
+
 #### Next: [Making use of wildcards](Wildcards)
