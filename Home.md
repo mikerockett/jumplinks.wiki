@@ -42,4 +42,4 @@ The module manages your permanent and temporary redirects (jumplinks) - useful f
 9. [Module configuration](Configuration)
 10. [Adding jumplinks via the API](Add-with-API)
 11. [Adding mapping collections via the API](Add-Mapping-Collections-with-API)
-12. **[Examples](See Examples)**
+12. **[See Examples](Examples)**
