@@ -12,4 +12,4 @@ For reference, here are some examples of the different use-cases:
 |  | content/{path}[/] | {path}/ |
 | Page IDs | index.html | page:1 |
 | URLs | fb | https://www.facebook.com/MyPage |
-|  | fb/{!page} | https://www.facebook.com/{page} |
+| (no wildcard cleaning) | fb/{!page} | https://www.facebook.com/{page} |
