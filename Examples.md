@@ -13,3 +13,4 @@ For reference, here are some examples of the different use-cases:
 | Page IDs | index.html | page:1 |
 | URLs | fb | https://www.facebook.com/MyPage |
 | (no wildcard cleaning) | fb/{!page} | https://www.facebook.com/{page} |
+| Non-capturing Groups | wp-<admin|content|includes|login>{all} | /hacker-destination |
