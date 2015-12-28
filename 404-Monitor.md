@@ -2,7 +2,7 @@
 
 #### 404 Monitor
 
-Jumplinks now ships with a 404 Monitor, which helps you keep track of hits to pages that do not exist so that you may later create Jumplinks for them.
+Jumplinks ships with a 404 Monitor, which helps you keep track of hits to pages that do not exist so that you may later create Jumplinks for them.
 
 **Turning it on:**
 
