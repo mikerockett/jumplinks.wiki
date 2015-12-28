@@ -20,7 +20,7 @@ For example:
 
 Of course, it would take forever to type all these in if you have a large list of categories, so see if your old platform can export them in this format. If not, then write a small script that pulls them from your database and saves them in the format required.
 
-**Note:** Each mapping will be cleaned according to the [*Wildcard Cleaning* setting](Configuration#wildcard-cleaning) defined in the module's configuration.
+> **Note:** Each mapping will be cleaned according to the [*Wildcard Cleaning* setting](Configuration#wildcard-cleaning) defined in the module's configuration.
 
 ---
 
@@ -47,8 +47,6 @@ Where `name` is the wildcard's identifier, and `mapping-collection-name` is the 
 If the ID does not exist in your collection, then it'll simply replace the destination parameter with the ID itself.
 
 In our running example, `category.php?catid=124` would redirect to `category/124`, because `124` was not defined in the collection.
-
-**Note:** This behaviour will probably change soon: if an ID is not found, it'll throw a 404.
 
 ---
 
