@@ -53,7 +53,7 @@ Note that you can make use of *either/or* a start/end time. If you select a star
 
 You can edit your jumplinks by clicking on their source paths under *Setup* > *Jumplinks*.
 
-If you want to delete one, the option is provided at the bottom of the editing page.
+To clear the hits for a jumplink, check the relevant checkbox at the bottom of the editor, and save. The same can be said for deleting.
 
 ---
 
