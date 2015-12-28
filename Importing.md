@@ -44,7 +44,7 @@ If you want to skip any redirects, uncheck the box in the first column.
 
 Then, click on *Import Data*, and your new jumplinks will be registered.
 
-**Note:** The hit counter for each redirect will also be imported.
+> **Note:** The hit counter for each redirect will also be imported.
 
 ---
 
