@@ -16,13 +16,13 @@ Name | Assumes Type
 
 #### Examples:
 
-Source                             | Converts to                             | Destination URI
-------                             | -----------                             | -----------
-page/`{page}`.html                 | page/`{page:segment}`.html              | `{page}`/
-cms/`{page}`.`{ext}`               | cms/`{page:segment}`.`{ext:ext}`        | `{page}`/
-index.php?page=`{path}`            | index.php?page=`{path:segments}`        | `{path}`/
-index.php/`{segments}`             | index.php/`{segments:segments}`         | `{segments}`/
-products.aspx?ProdName=`{name}`    | products.aspx?ProdName=`{name:segment}` | products/`{name}`/
+Source                             | Converts to                             
+------                             | -----------                             
+page/`{page}`.html                 | page/`{page:segment}`.html              
+cms/`{page}`.`{ext}`               | cms/`{page:segment}`.`{ext:ext}`        
+index.php?page=`{path}`            | index.php?page=`{path:segments}`        
+index.php/`{segments}`             | index.php/`{segments:segments}`         
+products.aspx?ProdName=`{name}`    | products.aspx?ProdName=`{name:segment}` 
 
 ---
 
