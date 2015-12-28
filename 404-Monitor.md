@@ -1,3 +1,5 @@
+> **Note:** This monitor is very basic in its functionality. There are plans to rewrite completely and move it to a separate module that integrates with Jumplinks.  The new module would have more features, too.
+
 #### 404 Monitor
 
 Jumplinks now ships with a 404 Monitor, which helps you keep track of hits to pages that do not exist so that you may later create Jumplinks for them.
