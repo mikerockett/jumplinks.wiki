@@ -4,11 +4,14 @@
 
 Under *Setup*, navigate to Jumplinks. Click on "Register First/Another/New Jumplink"
 
-The page that loads will present four fields to you:
+The page that loads will present these fields to you:
 
-- Source Path
-- Select a Page
-- Destination URI/URL
+- Source
+- Destination
+  - Specify a destination (manual)
+  - Or select one using ... (auto)
+    - Page Tree
+    - Auto-Complete
 - Timed Activation
 
 ---
