@@ -28,9 +28,9 @@ Examples:
 
 **2. Then, either select a destination page, or enter your own URI/URL**
 
-In most cases, you'll want to use the page selector, unless you're making use of [wildcards](Wildcards), [mapping collections](Mapping-Collections), or absolute URLs. As such, using the selector is optional.
+In most cases, you'll want to use the page selector or auto-complete field, unless you're making use of [wildcards](Wildcards), [mapping collections](Mapping-Collections), or absolute URLs to external sites. As such, using the selector is optional.
 
-When entering your own URI, please omit the leading slash. If you want to use an absolute URL, then enter the full URL scheme (i.e. "http://" or "ftp://").
+When entering your own URI, please omit the leading slash (this will be trimmed automatically, however). If you want to use an absolute URL, then enter the full URL scheme (i.e. "http://" or "ftp://").
 
 Examples:
 
