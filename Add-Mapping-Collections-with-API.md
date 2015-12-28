@@ -22,3 +22,8 @@ And you don't have to use IDs:
 If you're running the function over a loop (post by post, or page by page), calling `collection()` with the name of an existing collection will add to it.
 
 (Thanks to [Dave Damage](https://processwire.com/talk/user/2950-dave-damage/) for bringing this up.)
+
+
+---
+
+#### Next: [See Examples](Examples)
