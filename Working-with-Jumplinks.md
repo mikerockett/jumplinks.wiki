@@ -16,11 +16,11 @@ The page that loads will present these fields to you:
 
 ---
 
-**1. In the Source Path field, enter the URI you'd like to match.**
+**1. In the Source field, enter the URI you'd like to match.**
 
-Omit the leading forward slash.
+Omit the leading forward slash (slashes will be trimmed automatically if you use them).
 
-Examples:
+**Examples:**
 
 - about.php
 - Welcome/default.aspx
@@ -35,7 +35,7 @@ In most cases, you'll want to use the page selector or auto-complete field, unle
 
 When entering your own URI, please omit the leading slash (this will be trimmed automatically, however). If you want to use an absolute URL, then enter the full URL scheme (i.e. "http://" or "ftp://").
 
-Examples:
+**Examples:**
 
 - about/
 - welcome/
