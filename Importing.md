@@ -6,6 +6,8 @@ You'll be presented with a form that contains two fields - one for your CSV data
 
 Paste in your old redirects into the text area, where each one is on its own line. You may use any standard delimeter you like (comma, colon, semi-colon, period, pipe, or tab), so long as it is consistent throughout. Any URI/URL that contains the delimter must be wrapped in double quotes.
 
+> **Note:** If you only import one jumplink via CSV (what's the point?), it won't work. The CSV parser tries to determine the delimeter on its own, and cannot do so from only one line.
+
 **Allowed Columns:** Source, Destination, Time Start, Time End. The last two columns are optional - when used, they should contain any valid date/time string. However, if they are used in one line, then all other lines should have blank entries for these columns.
 
 **Example 1:**
