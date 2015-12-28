@@ -2,17 +2,11 @@
 
 ---
 
-#### What it is
+#### Introduction
 
-Jumplinks is a Process module intended for ProcessWire 2.5/2.6, and is an enhanced version of the original [ProcessRedirects](https://processwire.com/talk/topic/148-release-redirects/) by [Antti](https://twitter.com/apeisa).
+Jumplinks is an enhanced version of the original [ProcessRedirects](http://modules.processwire.com/modules/process-redirects/) by [Antti Peisa](https://twitter.com/apeisa). The Process module manages your permanent and temporary redirects (jumplinks), useful for when you're migrating over to ProcessWire from another system/platform. Each jumplink supports wildcards, shortening the time needed to create redirects.
 
----
-
-#### What it does
-
-The module manages your permanent and temporary redirects (jumplinks) - useful for when you're migrating over to ProcessWire from another CMS. Each jumplink supports standard and smart wildcards, so that you need not create multiple redirects for articles or blog entries.
-
-> Unlike similar modules for other platforms, wildcards in Jumplinks are much easier to work with, as we don't expose Regular Expressions - instead, we use parameters/placeholders.
+Unlike similar modules for other platforms, wildcards in Jumplinks are much easier to work with, as we don't expose Regular Expressions. Instead, we use parameters/placeholders.
 
 ---
 
@@ -24,7 +18,7 @@ The module manages your permanent and temporary redirects (jumplinks) - useful f
 - Selectors for finding pages containing legacy location information
 - Timed activation (start and/or end at a specific time)
 - Monitors 404-hits so you can later create jumplinks for them
-- Remembers last hit on a jumplink, and notifies you if it has gone stale
+- Remembers last hit on a jumplink, and notifies you if it has gone stale (hits are clearable)
 - Support for legacy domains if you're migrating over slowly on a production server
 - The ability to import your jumplinks from CSV or from ProcessRedirects
 
