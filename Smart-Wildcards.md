@@ -7,7 +7,7 @@ In other words, instead of declaring a wildcard with a name and a type, you'd ju
 Name | Assumes Type
 ---- | ------------
 `all` | `all`
-`ext` | `ext` (I mean, using `{ext:ext}` just looks mad)
+`ext` | `ext`
 `name`, `title`, `page`, `post`, `user`, `model`, and `entry` | `segment`
 `path` and `segments` | `segments`
 `year`, `month`, `day`, `id`, and `num` | `num`
