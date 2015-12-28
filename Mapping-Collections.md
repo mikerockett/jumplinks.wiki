@@ -1,6 +1,6 @@
 #### What on earth are mapping collections?
 
-Good question. Essentially, they're lists you maintain of key/value pairs that you use in wildcards. Mapping collections come in handy when you're trying to redirect `category.php?catid=123` to `category/ramblings`. Neat, right?
+Good question. Essentially, they're lists you maintain of key/value pairs that you use in wildcards. Mapping collections come in handy when you're trying to redirect `category.php?catid=123` to `category/ramblings` with a single jumplink. Neat, right?
 
 ---
 
