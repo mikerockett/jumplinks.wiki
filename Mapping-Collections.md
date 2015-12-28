@@ -38,7 +38,7 @@ The format for the destination wildcard is:
 
     {name|mapping-collection-name}
 
-Where `name` is anything you want, and `mapping-collection-name` is the name of the collection you've installed.
+Where `name` is the wildcard's identifier, and `mapping-collection-name` is the name of the collection you've installed.
 
 ---
 
