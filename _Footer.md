@@ -1,1 +1,0 @@
-© Mike Anthony, All Rights Reserved. | [Need some help?](https://processwire.com/talk/topic/8697-module-jumplinks/)
